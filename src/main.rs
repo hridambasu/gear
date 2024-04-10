@@ -2,12 +2,14 @@ use std::sync::{Arc, Mutex};
 use std::thread;
 use std::fmt::Debug;
 
+const threshold:usize = 100; // Threshold set to 100
+
 pub fn from_elem<T: Clone + Default>(elem: T, n: usize) -> Vec<T> {
     vec![elem; n]
 }
 
 // Function to split work between threads based on a threshold
-fn split_work<T, R>(input: Vec<T>, f: fn(T) -> R, threshold: usize) -> Vec<R> 
+fn split_work<T, R>(input: Vec<T>, f: fn(T) -> R) -> Vec<R> 
 where
     T: Send + Sync + Clone + 'static,
     R: Send + 'static + Debug + Default + Clone,
@@ -58,6 +60,6 @@ fn main() {
     // Example function to compute square
     let square = |x: i64| x * x;
 
-    let results = split_work(data, square, 100); // Threshold set to 100
+    let results = split_work(data, square); 
     println!("{:?}", results);
 }
