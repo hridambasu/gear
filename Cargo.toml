@@ -1,9 +1,19 @@
 [package]
-name = "thread_split_work"
-version = "0.1.0"
+name = "gear"
+version = "0.2.0"
+authors = ["Hridam Basu <hridam.basu@gmail.com>"]
 edition = "2021"
+rust-version = "1.63"
+description = "Threshold-gated data parallelism on scoped threads: split work across cores only when the input is big enough to pay for it."
+repository = "https://github.com/hridambasu/gear"
+readme = "README.md"
+license = "MIT"
+keywords = ["parallel", "threads", "concurrency", "map-reduce", "scoped"]
+categories = ["concurrency", "algorithms"]
+exclude = [".github/"]
 
-# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+[lib]
+bench = false
 
 [dependencies]
-num_cpus = "1.13.0"
+
