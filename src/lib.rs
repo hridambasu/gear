@@ -130,3 +130,8 @@ where
 {
     Gear::new().map_reduce(input, identity, map, reduce)
 }
+
+/// Compiles and runs the Rust snippets in `README.md` as doctests.
+#[cfg(doctest)]
+#[doc = include_str!("../README.md")]
+struct ReadmeDoctests;
