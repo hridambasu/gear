@@ -55,5 +55,5 @@ The prototype binary is now a documented, tested library crate named `gear`.
 - Initial prototype: a binary that squares one million numbers, splitting the
   work across threads when the input exceeds a fixed threshold.
 
-[0.2.0]: https://github.com/hridambasu/gear/compare/60bd623...v0.2.0
+[0.2.0]: https://github.com/hridambasu/gear/compare/60bd623...07e9648
 [0.1.0]: https://github.com/hridambasu/gear/tree/60bd623a54de89aa02a20fc921e8432d86bfa085
