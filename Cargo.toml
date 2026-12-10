@@ -17,3 +17,9 @@ bench = false
 
 [dependencies]
 
+[[bench]]
+name = "throughput"
+harness = false
+
+[profile.bench]
+debug = false
